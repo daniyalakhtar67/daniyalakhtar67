@@ -20,6 +20,7 @@ Always open to internships, freelance work, and collaborations — feel free to 
 - Supabase
 - Git & GitHub
 - Fun Facts
+- Docker
 
 ## Always learning something new.
 - Tea over coffee, every time. 
