@@ -6,7 +6,7 @@ I love building clean, scalable apps with Flutter and Dart — right now I'm dee
 
 I'm passionate about learning new technologies, solving real-world problems, and turning ideas into software people actually enjoy using.
 
-Currently sharpening my skills in Flutter, Firebase, and clean architecture patterns while building cross-platform apps for Android, iOS, web, and desktop.
+Currently sharpening my  skills in Flutter, Firebase, and clean architecture patterns while building cross-platform apps for Android, iOS, web, and desktop.
 
 Always open to internships, freelance work, and collaborations — feel free to reach out!
 
